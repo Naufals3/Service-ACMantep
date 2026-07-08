@@ -15,7 +15,10 @@
     />
 
     <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="style.css"></link> 
   </head>
+
   <body>
     <!-- navbar start -->
     <nav class="navbar">
@@ -25,12 +28,50 @@
         <a href="#services">Services</a>
         <a href="#harga">Harga</a>
         <a href="#testimoni">Testimoni</a>
-        <a href="#contact">Kontak</a>
+        <a href="#kontak">Kontak</a>
       </div>
 
       <div class="navbar-extra">
-        <a href="#" id="menu"><i data-feather="menu"></i></a>
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
       </div>
+
+    <!-- Search Form start -->
+    <div class="search-form">
+      <input type="search" id="search-box" placeholder="search here...">
+      <label for="search-box"><i data-feather="search"></i></label>
+    </div>
+    <!-- Search Form end -->
+
+    <!-- Shopping Cart start -->
+    <div class="shopping-cart">
+      <div class="cart-item">
+        <img src="" alt="">
+        <div class="item-detail">
+          <h3>Product 1</h3>
+          <div class="item-price">IDR 30K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      <div class="cart-item">
+        <img src="" alt="">
+        <div class="item-detail">
+          <h3>Product 1</h3>
+          <div class="item-price">IDR 30K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+      <div class="cart-item">
+        <img src="" alt="">
+        <div class="item-detail">
+          <h3>Product 1</h3>
+          <div class="item-price">IDR 30K</div>
+        </div>
+        <i data-feather="trash-2" class="remove-item"></i>
+      </div>
+    </div>
+    <!-- Shopping Cart end -->
     </nav>
 
     <!-- hero section -->
@@ -39,22 +80,146 @@
         <h1>Service AC cepat & berkualitas, <span>Mantep</span></h1>
         <p>Teknisi Berpengalaman • Bergaransi • Bisa panggilan ke rumah</p>
         <br />
-        <a href="https://wa.me/62895631934654" class="cta"
-          >Pesan via whatsapp</a
-        >
       </main>
     </section>
 
     <!-- section services -->
     <section id="services" class="services">
-      <h2><span>Layanan</span> Kami</h2>
-      <div class="services-list"></div>
+      <h2>Layanan <span>Kami</span></h2>
+      <div class="row">
+        <div class="services-img">
+          <img src="Cleaning.webp" alt="Layanan Kami" />
+        </div>
+        <div class="content">
+          <h3>*Cuci Bersih AC*</h3>
+          <p>
+            AC Lebih dingin & bersih maksimal, hemat listrik dan pastinya awet.
+          </p>
+          <br />
+          <h3>*Isi Freon*</h3>
+          <p>Freon R303, R304, R305 lengkap untuk semua jenis AC.</p>
+          <br />
+          <h3>*Perbaikan AC*</h3>
+          <p>
+            Layanan perbaikan AC yang profesional dan terpercaya untuk semua
+            jenis kerusakan, bocor, mati total dan masalah lainnya.
+          </p>
+        </div>
+      </div>
     </section>
+
+    <!-- section harga -->
+    <section id="harga" class="harga">
+      <h2>Harga <span>Pelayanan</span></h2>
+      <div class="row">
+        <div class="harga-item">
+          <img src="cucibersih.jpg" 
+          alt="Cuci Bersih AC" class="harga-item-img" />
+          <h3 class="harga-title">*Cuci Bersih AC*</h3>
+          <p class="harga-title-price">Rp 80.000</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="harga-item">
+          <img src="cucibersih.jpg" 
+          alt="Cuci Bersih AC" class="harga-item-img" />
+          <h3 class="harga-title">*Isi Freon*</h3>
+          <p class="harga-title-price">Rp 150.000</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="harga-item">
+          <img src="cucibersih.jpg" 
+          alt="Cuci Bersih AC" class="harga-item-img" />
+          <h3 class="harga-title">*Perbaikan AC*</h3>
+          <p class="harga-title-price">Rp 200.000</p>
+        </div>
+      </div>
+    </section>
+
+<!-- section testimoni -->
+    <section id="testimoni" class="testimoni">
+      <h2>Testimoni <span>Pelanggan</span></h2>
+      <div class="row">
+        <div class="testimoni-item">
+          <p>
+            "Pelayanan yang sangat memuaskan! Teknisi datang tepat waktu dan
+            bekerja dengan sangat profesional. AC saya sekarang dingin kembali
+            setelah beberapa bulan bermasalah. Terima kasih, Service AC Mantep!"
+          </p>
+          <h3>- Budi Santoso</h3>
+          <br>
+          <p>
+            "Saya sangat puas dengan layanan Service AC Mantep. Teknisi mereka
+            sangat ramah dan berpengalaman. AC saya sekarang bekerja dengan
+            sempurna setelah mereka melakukan perbaikan. Saya pasti akan
+            merekomendasikan layanan ini kepada teman dan keluarga saya!"
+          </p>
+          <h3>- Ani Wijaya</h3>
+          <br>
+          <p>
+            "Layanan Service AC Mantep sangat membantu. Mereka menyelesaikan masalah AC saya dengan cepat dan efisien. Saya sangat merekomendasikan layanan ini kepada siapa pun yang membutuhkan perbaikan AC."
+          </p>
+          <h3>- Citra Dewi</h3>
+        </div>
+      </div>
+
+<!-- Section Kontak -->
+      <section id="kontak" class="kontak">
+        <h2>Kontak <span>Kami</span></h2>
+        <p>Untuk  pemesanan atau informasi lebih lanjut, bisa melalui:</p>
+        <p><i data-feather="phone"></i> 0895-6319-34654</p>
+        <p><i data-feather="mail"></i> info@serviceacmantep.com</p>
+
+      <div class="row">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31724.83962063701!2d106.90609521083981!3d-6.315511799999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e699362077949ff%3A0xff298d03f1edc969!2sServic%20AC%20bekasi%20.(cahaya%20Gilarmandiri.)!5e0!3m2!1sid!2sid!4v1782288614824!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      <form action="">
+        <div class="input-group">
+          <i data-feather="user"></i>
+          <input type="text" placeholder="nama">
+        </div>
+        <div class="input-group">
+          <i data-feather="mail"></i>
+          <input type="text" placeholder="email">
+        </div>
+        <div class="input-group">
+          <i data-feather="phone"></i>
+          <input type="text" placeholder="no hp">
+        </div>
+        <button type="submit" class="btn">kirim pesan</button>
+      </form>
+
+    </div>
+    </section>
+
+    <!-- Footer start -->
+  <footer>
+    <div class="socials">
+      <a href="#"><i data-feather="instagram"></i></a>
+      <a href="#"><i data-feather="twitter"></i></a>
+      <a href="#"><i data-feather="facebook"></i></a>
+    </div>
+
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#harga">Harga</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#contact">Kontak</a>
+    </div>
+
+    <div class="credit">
+      <p>Created by <a href="">mnfaall</a>. | &copy; 2026.</p>
+    </div>
+  </footer>
+  <!-- Footer end -->
 
     <script>
       feather.replace();
     </script>
 
-    <script></script>
+<script src="js/script.js"></script>
   </body>
 </html>
